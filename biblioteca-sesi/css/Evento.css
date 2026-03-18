@@ -1,0 +1,408 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fafaef;
+  min-height: 100vh;
+  font-family: Poppins;
+}
+
+header {
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  padding: 25px;
+  width: 100%;
+  height: 152px;
+  background-color: #920b00;
+}
+
+header p {
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.instagram {
+  width: 168px;
+  height: 40px;
+  background-color: #FAFAEF;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.instagram .span {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #A7A7A7;
+}
+
+.instagram p {
+  color: #000;
+}
+
+a {
+  text-decoration: none;
+}
+
+.cabecalho p {
+  font-size: 24px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #fafaef;
+}
+
+.cabecalho a {
+  text-decoration: none;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+}
+
+.cabecalho .caminho-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: 42px;
+}
+.topicos {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#reta1 {
+  display: block;
+  height: 5px;
+  width: 40%;
+  background-color: #C52B1F;
+}
+
+#reta2 {
+  display: block;
+  height: 5px;
+  width: 40%;
+  background-color: #C52B1F;
+}
+
+.topicos h2 {
+  color: #C52B1F;
+  font-weight: 500;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.cabecalho {
+    background: linear-gradient(to bottom, #A7A7A7 5%, #920b00 5%);
+    height: 58px;
+    margin-top: 37px;
+    align-content: center;
+}
+
+.cabecalho p {
+    font-size: 24px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #FAFAEF;
+}
+
+.cabecalho a {
+    text-decoration: none;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+}
+
+.cabecalho .caminho-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 42px;
+}
+
+.cabecalho #seta {
+    font-size: 50px;
+}
+
+.caminho-links a:hover {
+    transform: scale(1.1);
+    transition: all 0.2s ease-out allow-discrete;
+}
+
+.banner-section {
+  display: flex;
+  height: 45px;
+  background-color: #de2f2f;
+  margin-top: 37px;
+  align-items: center;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: white;
+  gap: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  margin-left: 40px;
+}
+
+.banner a {
+  color: white;
+  transition: ease;
+}
+
+.banner a:hover {
+  transform: scale(1.08);
+}
+
+.calendar-section {
+  padding: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.dropdown {
+  padding: 10px;
+  border-radius: 20px;
+  border: 3px solid #c7463e;
+  box-shadow: 2px 2px 4px #ccc;
+  font-size: 16px;
+}
+
+.calendar-box {
+  border: 2px solid #0056b3;
+  padding: 10px;
+  background: #dcdcdc;
+}
+
+.calendar-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.calendar-title h1 {
+  color: #8b0000;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.calendar-title h2 {
+  color: #8b0000;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day-title {
+  text-align: center;
+  background: #8b0000;
+  color: white;
+  padding: 10px 0;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.day {
+  background: #fefef3;
+  border-radius: 20px;
+  min-height: 80px;
+  padding: 5px;
+  position: relative;
+  cursor: pointer;
+}
+
+.day.dark {
+  background: #8b0000;
+  color: white;
+}
+
+.day span {
+  position: absolute;
+  top: 5px;
+  left: 10px;
+  font-weight: bold;
+}
+
+.event {
+  background-color: purple;
+  color: white;
+  border-radius: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  position: absolute;
+  top: 25px;
+  left: 10px;
+  right: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.reta1 {
+  align-items: center;
+}
+
+.evento-back {
+  background: url(../imgBackground/backgroundpage2.png);
+  width: 1520px;
+  height: 600px;
+  margin-top: 40px;
+}
+
+.evento-container {
+  background-color: #FAFAEF;
+  display: flex;
+  gap: 10px;
+  border: 3px solid #cbd5e1;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: 10px 150px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* para suavizar */
+}
+
+.evento-back {
+  padding-top: 10px;
+  /* espaço interno */
+}
+
+.evento-info {
+  flex: 1;
+  min-width: 550px;
+}
+
+.evento-foto img {
+  width: 100%;
+  border-radius: 12px;
+  max-width: 500px;
+}
+
+.evento-foto {
+  text-align: center;
+  margin-left: 30px;
+  width: 500px;
+  width: 500px;
+}
+
+.evento-info {
+  flex: 1;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.evento-info h2 {
+  color: #8b0000;
+  font-size: 58px;
+  margin-top: 10px;
+  font-family: 'Poppins';
+}
+
+.evento-info p {
+  font-size: 26px;
+  line-height: 1;
+  color: #333;
+  max-width: 550px;
+
+
+}
+
+.evento-info hr {
+
+  margin: 20px 0;
+  border: 0;
+  border-top: 2px solid #ccc;
+}
+
+.modal-link {
+  color: #8b0000;
+  font-size: 26px;
+  text-decoration: underline;
+}
+
+.evento-foto img {
+  width: 100%;
+  border-radius: 12px;
+  padding-right: 40px;
+  margin-top: 10px;
+}
+
+.evento-foto p {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #333;
+  padding-left: 144px;
+}
+
+.footer {
+  background-color: #920B00;
+  /* verde escuro SESI */
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.footer .left,
+.footer .center,
+.footer .right {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 10px;
+}
+
+.footer a {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer a:hover {
+  text-decoration: none;
+}
+
+.footer .icon-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer {
+  font-size: 16px;
+}
+
+.footer .left .icon-text i,
+.footer strong {
+  font-size: 24px;
+}

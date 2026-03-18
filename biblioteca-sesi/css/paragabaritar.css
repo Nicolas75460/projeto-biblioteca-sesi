@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fafaef;
+    min-height: 100vh;
+    font-family: Poppins;
+}
+
+header {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 25px;
+    width: 100%;
+    height: 152px;
+    background-color: #007600;
+}
+
+header p {
+    color: white;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.instagram {
+    width: 168px;
+    height: 40px;
+    background-color: #FAFAEF;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.instagram .span {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #A7A7A7;
+}
+
+.instagram p {
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+}
+
+.cabecalho {
+    background: linear-gradient(to bottom, #A7A7A7 5%, #007600 5%);
+    height: 58px;
+    margin-top: 37px;
+    align-content: center;
+}
+
+.cabecalho p {
+    font-size: 24px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #FAFAEF;
+}
+
+.cabecalho a {
+    text-decoration: none;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+}
+
+.cabecalho .caminho-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 42px;
+}
+
+.cabecalho #seta {
+    font-size: 50px;
+}
+
+#parte-cima {
+    position: relative;
+    overflow: hidden;
+}
+
+#imagem-mulher {
+    position: absolute;
+    right: 160px;
+    bottom: 28px;
+    height: 560px;
+}
+
+.fraseImagem {
+    display: flex;
+    justify-content: space-around;
+}
+
+#parte-cima .escrita-frase {
+    margin: auto;
+    font-size: 45px;
+    font-weight: bold;
+    color: #464646;
+    width: 670px;
+    text-align: justify;
+}
+
+#parte-cima .escrita-frase h1 {
+    text-indent: 1em;
+}
+
+#parte-cima .caminho-links a:hover {
+    transform: scale(1.1);
+    transition: all 0.2s ease-out allow-discrete;
+}
+
+#parte-cima .imagem-frase {
+    display: flex;
+    justify-content: end;
+    margin-right: 100px;
+}
+
+#parte-cima .imagem-frase .circulo {
+    width: 500px;
+    height: 500px;
+    background-color: #FAFAEF;
+    border-radius: 50%;
+    border: 27px solid #007600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#parte-cima .circulo .circulo-dentro {
+    width: 410px;
+    height: 410px;
+    background-color: #007600;
+    border-radius: 50%;
+}
+
+.topicos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topicos #reta1 {
+    display: block;
+    height: 5px;
+    width: 113px;
+    background-color: #007600;
+}
+
+.topicos #reta2 {
+    display: block;
+    height: 5px;
+    width: 54%;
+    background-color: #007600;
+}
+
+.topicos h2 {
+    color: #007600;
+    font-weight: 500;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.topicos2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topicos2 h2 {
+    color: #007600;
+    font-weight: 500;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.topicos2 #reta2 {
+    display: block;
+    height: 5px;
+    width: 48%;
+    background-color: #007600;
+}
+
+.topicos2 #reta1 {
+    display: block;
+    height: 5px;
+    width: 175px;
+    background-color: #007600;
+}
+
+#participar-background {
+    width: 100%;
+    height: 785px;
+    background-size: cover;
+    margin-top: 35px;
+    background-image: url("../imgBackground/backgroundPageParaGabaritar.png");
+    background-position: center;
+    margin-bottom: 30px;
+}
+
+#participar {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 3rem;
+}
+
+#participar h2 {
+    font-family: "Neue Plak Extended Bold";
+    font-size: 3rem;
+    color: white;
+}
+
+.container {
+    height: 624px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: start;
+}
+
+.card {
+    width: 120px;
+    border-radius: 15px;
+    background-size: cover;
+    cursor: pointer;
+    overflow: hidden;
+    margin: 0 10px;
+    display: flex;
+    align-items: flex-end;
+    transition: 0.6s cubic-bezier(0.28, -0.03, 0, 0.99);
+    box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.8);
+    background-color: white;
+}
+
+.card>.row {
+    color: white;
+    display: flex;
+    margin-bottom: 30px;
+    flex-wrap: nowrap;
+}
+
+.card>.row>.icon {
+    background: #d9d9d9;
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+
+.card>.row>.description {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    height: 80px;
+    width: 124px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition-delay: 0.3s;
+    transition: all 0.3s ease;
+}
+
+input {
+    display: none;
+}
+
+input:checked+label {
+    width: 435px;
+    height: 624px;
+    box-shadow: inset 0px -175px 150px -50px rgb(0, 0, 0);
+}
+
+input:checked+label .icon {
+    display: none;
+}
+
+input:checked+label .description {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+.card[for="c1"] {
+    background-image: url("../imgLivros/livroRedação.png");
+}
+
+.card[for="c2"] {
+    background-image: url("../imgLivros/apostilaEnem.png");
+}
+
+.card[for="c3"] {
+    background-image: url("../imgLivros/livroHistória.png");
+}
+
+#dicas-estudos {
+    height: 1300px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.informacoes-aluno {
+    width: 510px;
+    height: 607px;
+    border: 5px solid #007600;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    box-shadow: 1px 5px 4px black;
+}
+
+.informacoes-titulo h1 {
+    color: #096C0A;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.informacoes-aluno img {
+    width: 422px;
+    height: 422px;
+    border-radius: 15px;
+    border: 3px solid black;
+}
+
+.dica-aluno {
+    background-image: url(/imgBackground/backgroundPageParaGabaritar.png);
+    width: 814px;
+    height: 607px;
+    border-radius: 15px;
+    display: flex;
+    text-align: end;
+}
+
+.dica-aluno-inverso {
+    text-align: left;
+}
+
+.container-dica {
+    width: 740px;
+    height: 537px;
+    background-color: #FAFAEF;
+    margin: auto;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.container-dica h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #096C0A;
+}
+
+.container-dica p {
+    font-size: 32px;
+    font-weight: 500;
+    color: #464646;
+}
+
+.footer {
+    background-color: #007600;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer .left,
+.footer .center,
+.footer .right {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 10px;
+}
+
+.footer a {
+    color: white;
+}
+
+.footer .icon-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer {
+    font-size: 19px;
+}
+
+.footer .left .icon-text i,
+.footer strong {
+    font-size: 24px;
+}
